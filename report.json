@@ -1,433 +1,413 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "repos": [
   {
-   "full_name": "ItsNotRexed/Leonida",
-   "url": "https://github.com/ItsNotRexed/Leonida",
-   "stars": 16063,
-   "language": "Python",
-   "category": "Games & Creative",
-   "what": "A project that claims to be a native PC recompilation of the Xbox version of Grand Theft Auto 6, built from the user's own copy. Aimed at gamers and reverse-engineering hobbyists.",
-   "advantages": [
-    "Very high interest",
-    "Documented build steps and project status",
-    "Build-from-your-own-copy model"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Copyright and legal exposure around a commercial game",
-    "Stars (16k) far out of proportion to a user-owned account and brand-new repo; possible hype or star inflation",
-    "Runs build tooling and binaries on your machine",
-    "GPL-3.0 license"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Do not run builds directly. In a throwaway folder, have Claude Code read the build scripts and list downloads, executables and file writes first."
-  },
-  {
-   "full_name": "erkamyaman/rust-anything",
-   "url": "https://github.com/erkamyaman/rust-anything",
-   "stars": 8080,
-   "language": "Rust",
-   "category": "Developer Tools",
-   "what": "A tool that guides rewriting an app in Rust piece by piece, checking each step against the original's recorded behavior. Targets TypeScript, Python, C, Go, Ruby and Java projects.",
-   "advantages": [
-    "MIT license",
-    "Behavior-checked incremental migration",
-    "Multi-language support"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Executes the original app to record behavior",
-    "Brand-new owner with high stars vs forks",
-    "Generated code needs human review"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Try it on a small sample project first; ask Claude Code to drive the record-and-compare loop and review each generated Rust module."
-  },
-  {
-   "full_name": "bookwjitchieni1986/blender-ai-mcp-addon",
-   "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-   "stars": 2753,
-   "language": "",
-   "category": "AI & Agents",
-   "what": "A Blender add-on with a chat workspace and built-in MCP server so AI models can inspect scenes, build objects and edit materials. For 3D artists.",
-   "advantages": [
-    "MIT license",
-    "Works with several AI models",
-    "MCP integration"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Add-on executes AI-generated Python (bpy) inside Blender",
-    "Likely needs API keys for model providers",
-    "Very high stars vs 38 forks suggests possible star farming",
-    "No detected language and thin repo signals"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Inspect before installing: ask Claude Code to list how it executes generated scripts, its network calls and where keys are stored; test in a scratch Blender profile."
-  },
-  {
-   "full_name": "iamajmeena/neonclipping",
-   "url": "https://github.com/iamajmeena/neonclipping",
-   "stars": 2114,
-   "language": "Python",
-   "category": "Games & Creative",
-   "what": "A local open-source tool that turns YouTube, Twitch or Kick videos into captioned 9:16 clips with titles and hooks. For short-form video creators.",
-   "advantages": [
-    "Free and local, no account",
-    "MIT license",
-    "Uses local LLM"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Downloads third-party video content (copyright and terms issues)",
-    "May accept API keys for optional services",
-    "Stars high relative to forks and a new owner"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Ask Claude Code to review the pipeline for outbound network calls and run it in an isolated virtualenv on a sample video."
-  },
-  {
-   "full_name": "EL4CTEO/fast-anything",
-   "url": "https://github.com/EL4CTEO/fast-anything",
-   "stars": 2056,
-   "language": "Rust",
-   "category": "Developer Tools",
-   "what": "A toolkit for profiling Python, Node or Ruby apps and porting hot functions to Rust with a coding agent, verifying identical behavior.",
-   "advantages": [
-    "MIT license",
-    "Targeted, practical scope",
-    "Designed for coding agents"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Runs and profiles your code",
-    "Agent-generated native code needs review",
-    "Brand-new owner"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Use it as a workflow with Claude Code: profile, port one hot function, then run the equivalence checks before merging."
-  },
-  {
-   "full_name": "sybil-solutions/inference-optimisation-skill",
-   "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-   "stars": 1970,
-   "language": "Python",
-   "category": "AI & Agents",
-   "what": "An agent skill that guides hill-climbing the speed of local LLM serving: decode, speculative decoding, prefill, KV cache and startup time.",
-   "advantages": [
-    "MIT license",
-    "Organization owner",
-    "Clear workflow with stability checks"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Agent runs benchmarks and changes server config",
-    "Possibly mentions tokens for model downloads",
-    "Stars high relative to forks"
-   ],
-   "risk_level": "low",
-   "claude_code_tip": "Copy the skill into your Claude Code skills folder after reading it, then run it against a test model server rather than production."
-  },
-  {
-   "full_name": "omonkeyz/xbox-emulator",
-   "url": "https://github.com/omonkeyz/xbox-emulator",
-   "stars": 1359,
+   "full_name": "Marvisak/VIctory",
+   "url": "https://github.com/Marvisak/VIctory",
+   "stars": 14427,
    "language": "Rust",
    "category": "Games & Creative",
-   "what": "Progress notes and runtime for running Xbox Series X|S builds on PC, continuing another project.",
+   "what": "A compatibility layer that aims to run the Xbox Series version of a leaked or unreleased AAA game natively on Windows from user-supplied files. Aimed at enthusiasts; README says it is not playable yet (about 1 fps).",
    "advantages": [
-    "Documented progress",
-    "Rust codebase",
-    "GPL-3.0 license"
+    "GPL-3.0 licensed with an architecture doc",
+    "Honest status section about current limitations",
+    "Very active (thousands of forks and issues)"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "Requires dumped console game builds (legal issues)",
-    "Executes native binaries",
-    "Notes-style repo with vague scope",
-    "Stars far above forks"
+    "Requires copyrighted game files supplied by the user; legal and copyright exposure",
+    "Runs unmodified console x86-64 code inside the process, so unknown code is executed",
+    "Very high stars within days and 2,400+ open issues; hype and possible star inflation",
+    "Windows binaries and unofficial forks may carry malware"
    ],
    "risk_level": "high",
-   "claude_code_tip": "Never run it on your main machine; use a VM and ask Claude Code to summarize what the runtime touches first."
+   "claude_code_tip": "Do not run it. In a throwaway folder, have Claude Code read docs/architecture.md and the Cargo manifests and summarise the build scripts, network calls and file writes before any build."
   },
   {
-   "full_name": "R0Y00/Xbox2Windows",
-   "url": "https://github.com/R0Y00/Xbox2Windows",
-   "stars": 1332,
-   "language": "Python",
-   "category": "Games & Creative",
-   "what": "Research on statically recompiling Xbox Series X|S x64 code and shaders to Windows, with tests that build their own inputs.",
-   "advantages": [
-    "MIT license",
-    "Tests need no game files",
-    "Honest about unverified status"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "README admits full-game startup is unverified",
-    "Legal exposure around game recompilation",
-    "Builds and runs generated executables",
-    "Stars far above forks"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Read the test scripts with Claude Code and run them only in a VM or disposable environment."
-  },
-  {
-   "full_name": "Lemxy/WinRust",
-   "url": "https://github.com/Lemxy/WinRust",
-   "stars": 1253,
+   "full_name": "trustno1-coder/VIctory-NVIDIA",
+   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+   "stars": 9627,
    "language": "Rust",
-   "category": "Developer Tools",
-   "what": "A Windows shell replacement in Rust offering a taskbar, file manager, NTFS search, task manager and disk cleaner via one installer.",
-   "advantages": [
-    "Apache-2.0 license",
-    "Native, no Electron",
-    "Installer has an uninstall button"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Replaces core OS shell components",
-    "Prebuilt installer exe with broad system access",
-    "Disk cleaner can delete files",
-    "New owner, stars far above forks"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Do not install on a real machine; build in a VM and ask Claude Code to audit privileged operations and file deletion logic."
-  },
-  {
-   "full_name": "chuanqisun/spaceship",
-   "url": "https://github.com/chuanqisun/spaceship",
-   "stars": 1049,
-   "language": "HTML",
-   "category": "AI & Agents",
-   "what": "A browser-based experimental IDE where you steer ideas like a space pilot, with a live mode using Cerebras and Gemini.",
-   "advantages": [
-    "MIT license",
-    "Try-in-browser demo",
-    "Keys stay in local storage per README"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Asks for API keys",
-    "Thin README",
-    "Experimental project"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Try the hosted demo without keys first; if self-hosting, ask Claude Code to check how keys are stored and sent."
-  },
-  {
-   "full_name": "siliconjungle/shapeshift-labs-ink-studio",
-   "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
-   "stars": 1034,
-   "language": "JavaScript",
    "category": "Games & Creative",
-   "what": "A JavaScript toolkit for sculpting signed-distance solids and turning them into animated pixel-art Gaussian splats, usable from Node or a CLI.",
+   "what": "An NVIDIA-tuned variant of the VIctory Xbox-on-Windows compatibility layer using DLSS and frame generation. For users with RTX cards and their own game dump.",
    "advantages": [
-    "MIT license",
-    "Node and browser use",
-    "Broad feature set"
+    "GPL-3.0 licence",
+    "Specific benchmark claims and a clear bug-report procedure",
+    "Topics and docs describe the technical approach"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "Large feature surface from a new owner",
-    "npm install brings dependencies",
-    "Stars about 12x forks"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Install in a scratch project, review package scripts for install hooks, then drive the CLI from Claude Code."
-  },
-  {
-   "full_name": "boringmarketer/boring-marketing-skills",
-   "url": "https://github.com/boringmarketer/boring-marketing-skills",
-   "stars": 796,
-   "language": "Python",
-   "category": "AI & Agents",
-   "what": "A pack of 32 free marketing skills for Claude Code, Codex and Cursor covering research, copy, SEO, ads and email.",
-   "advantages": [
-    "MIT license",
-    "Skill format for Claude Code",
-    "Healthy fork ratio"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Skills steer agent behavior; prompts need review",
-    "Some skills may call external tools",
-    "Individual author"
-   ],
-   "risk_level": "low",
-   "claude_code_tip": "Read the skill files, then copy chosen ones into your .claude/skills folder and invoke them on a real campaign brief."
-  },
-  {
-   "full_name": "MSNightmare/FastUnlock",
-   "url": "https://github.com/MSNightmare/FastUnlock",
-   "stars": 682,
-   "language": "",
-   "category": "Security",
-   "what": "A published Windows Narrator lock-screen bypass 0day claiming to bypass BitLocker and execute code on the lock screen.",
-   "advantages": [
-    "Useful for security awareness",
-    "Includes video demo",
-    "MIT license"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Exploit code for an unpatched vulnerability",
-    "Could be misused against devices",
-    "Do not run outside authorized testing",
-    "Unverified claims"
+    "Requires a copyrighted game dump; legal risk",
+    "Executes unmodified console code and native Rust/DirectX code",
+    "Repo is days old with ~9.6k stars; a derivative of another project, so provenance is murky",
+    "Users are told to attach logs, which can contain local paths and system info"
    ],
    "risk_level": "high",
-   "claude_code_tip": "Do not run it. Use Claude Code only to read the write-up and draft a defensive mitigation checklist for your own fleet."
+   "claude_code_tip": "Treat as an untrusted binary project. Ask Claude Code to audit Cargo.toml build scripts, dependencies and any download steps in a throwaway clone before building anything."
   },
   {
-   "full_name": "pierridotite/mobile-agent-testers",
-   "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "stars": 673,
+   "full_name": "alesha-pro/llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "stars": 3777,
    "language": "Python",
+   "category": "AI & Agents",
+   "what": "Tiny pure x86-64 NASM projects: Qwen3-0.6B inference in 12 KB, a bootable bare-metal OS and a Mini-GPT trainer. For low-level and ML hobbyists.",
+   "advantages": [
+    "MIT licence",
+    "Zero libc, tiny and auditable in size",
+    "Benchmarks and proofs section in README"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Includes bare-metal boot, hypervisor and eBPF components that run with high privileges",
+    "Hand-written assembly is hard to review",
+    "Stars high for a 5-day-old repo"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Run only in a VM. Ask Claude Code to explain each phase directory, list any syscalls, eBPF loading and model downloads, and read the Makefiles before running make."
+  },
+  {
+   "full_name": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "stars": 3710,
+   "language": "TypeScript",
+   "category": "AI & Agents",
+   "what": "An open-source studio that turns coding agents (Claude Code, Codex, DeepSeek and others) into game builders, with 25 templates and a skill plus MCP setup. For people making mini-games with AI agents.",
+   "advantages": [
+    "Apache-2.0 licence from an organisation",
+    "Explicit Claude Code support and agent skills",
+    "Active commits and clear setup instructions"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Installs skills via npx and requires local MCP server setup, which gives agents tools and file access",
+    "Needs your own API keys for models and media",
+    "Uses Git LFS and downloads assets on first use",
+    "Very new; marketing-heavy README"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Install the skill in a scratch project first. Ask Claude Code to review the skill files and MCP server config for the permissions and commands they request before enabling them in real projects."
+  },
+  {
+   "full_name": "ProjectLeonida/mandy",
+   "url": "https://github.com/ProjectLeonida/mandy",
+   "stars": 3567,
+   "language": "Python",
+   "category": "Games & Creative",
+   "what": "A continuation of Leonida, a project to run the Xbox Series build of GTA VI on Windows from the user's own copy.",
+   "advantages": [
+    "GPL-3.0 licence",
+    "README has status, known problems and docs"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Requires copyrighted game files; legal risk",
+    "Part of a cluster of near-identical projects, a hotspot for malware lures",
+    "788 open issues and a brand-new organisation; stars out of proportion to age"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run. Ask Claude Code to read the Python entry points in a throwaway clone and list subprocess calls, downloads and file writes first."
+  },
+  {
+   "full_name": "Reukix/Reloc",
+   "url": "https://github.com/Reukix/Reloc",
+   "stars": 3505,
+   "language": "Swift",
    "category": "Mobile",
-   "what": "Runs 20 Claude Code agents on iOS Simulators and Android emulators in parallel on GitHub runners to find flow, translation, layout and accessibility bugs.",
+   "what": "An iOS and iPadOS location simulator that injects fake GPS via a virtual MFi accessory (iAP2/NMEA). For developers testing location features, though it can also be used to spoof location.",
    "advantages": [
-    "MIT license",
-    "Fits Claude Code workflows",
-    "Uses free CI runners"
+    "AGPL-3.0 licence",
+    "Multi-language documentation",
+    "Native Swift/Objective-C"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "Needs Anthropic API keys as CI secrets",
-    "Agents run actions on emulators",
-    "CI costs and token spend"
+    "Spoofing location can violate app or game terms of service",
+    "Uses accessory protocols that need device permissions",
+    "3,500 stars with zero open issues and a days-old repo; possible star inflation"
    ],
    "risk_level": "medium",
-   "claude_code_tip": "Fork it, store keys only as repository secrets, and limit the first run to two devices on a sample app."
+   "claude_code_tip": "Use only for testing your own apps. Ask Claude Code to list the entitlements, private API usage and network calls in the Xcode project before building."
   },
   {
-   "full_name": "leanprover-community/riemann-hypothesis",
-   "url": "https://github.com/leanprover-community/riemann-hypothesis",
-   "stars": 648,
-   "language": "Lean",
-   "category": "Other",
-   "what": "A community repo maintaining a Lean formalization of a claimed 2026 proof of the Riemann Hypothesis and GRH.",
-   "advantages": [
-    "Organization-run",
-    "Formal verification approach",
-    "Checks workflow"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "No license listed",
-    "Extraordinary claim, verify independently",
-    "Setup runs Lean tooling"
-   ],
-   "risk_level": "low",
-   "claude_code_tip": "Ask Claude Code to explain the comparator setup and the main theorem statements before building with lake."
-  },
-  {
-   "full_name": "0xkaka/homeport",
-   "url": "https://github.com/0xkaka/homeport",
-   "stars": 623,
-   "language": "HTML",
-   "category": "Infrastructure & DevOps",
-   "what": "Guides routing Claude, Google and Stripe traffic through a fixed residential proxy across devices via config snippets.",
-   "advantages": [
-    "Simple concept",
-    "Config copy-paste helper page",
-    "Chinese-language docs"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "No license and no description",
-    "Asks for proxy credentials",
-    "Promotes buying residential IPs; may violate service terms",
-    "Pasting configs into network tools"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Never enter real proxy credentials into a third-party page; have Claude Code review the page source and generate configs locally."
-  },
-  {
-   "full_name": "nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-   "url": "https://github.com/nataphong-lab/Open-Source-Face-Recognition-Ultimate",
-   "stars": 619,
-   "language": "Python",
-   "category": "AI & Agents",
-   "what": "An SDK for face recognition, liveness, anti-spoofing, landmarks and matching on Windows and Linux.",
-   "advantages": [
-    "Broad capabilities",
-    "Privacy-focused claim",
-    "Python bindings"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "No license",
-    "Forks nearly equal stars, an odd pattern",
-    "Biometric data privacy and legal issues",
-    "May ship prebuilt binaries"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Treat it as untrusted binaries: ask Claude Code to inventory shipped binaries and network behavior before use."
-  },
-  {
-   "full_name": "INK-Q/agy-fast",
-   "url": "https://github.com/INK-Q/agy-fast",
-   "stars": 581,
-   "language": "TypeScript",
-   "category": "AI & Agents",
-   "what": "An MCP accelerator plugin for Google Antigravity claiming fewer LLM turns and token use.",
-   "advantages": [
-    "MIT license",
-    "MCP plugin design",
-    "Benchmarks claimed"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Install uses curl piped to sh",
-    "Handles tokens and upload traffic",
-    "Performance claims unverified",
-    "Stars far above forks"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Download the install script and have Claude Code read it line by line before running; review MCP tools it exposes."
-  },
-  {
-   "full_name": "replit/datacat",
-   "url": "https://github.com/replit/datacat",
-   "stars": 560,
-   "language": "TypeScript",
-   "category": "Infrastructure & DevOps",
-   "what": "Self-hosted observability with metrics, logs, traces, dashboards and alerts on PostgreSQL or ClickHouse, accepting OpenTelemetry.",
-   "advantages": [
-    "Apache-2.0 license",
-    "Organization maintained",
-    "Self-hosting docs"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Requires deploying services and API keys",
-    "Early-stage project",
-    "Handles sensitive telemetry"
-   ],
-   "risk_level": "low",
-   "claude_code_tip": "Run it with docker compose locally and ask Claude Code to wire an OpenTelemetry exporter from a sample app to it."
-  },
-  {
-   "full_name": "realdody/americas-recomp",
-   "url": "https://github.com/realdody/americas-recomp",
-   "stars": 522,
-   "language": "",
+   "full_name": "fxceless/victory-fork",
+   "url": "https://github.com/fxceless/victory-fork",
+   "stars": 3397,
+   "language": "Rust",
    "category": "Games & Creative",
-   "what": "A repository with no description whose name suggests a game recompilation project.",
+   "what": "A work-in-progress fork of VIctory, now replaced by a copy of VIctory-NVIDIA's tree, for running an Xbox Series title on Windows.",
    "advantages": [
-    "GPL-2.0 license"
+    "GPL-3.0 licence",
+    "README is open about its provenance"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "No README could be fetched; description based on metadata only",
-    "No description",
-    "Likely legal exposure",
-    "Stars far above forks"
+    "Requires copyrighted game files; legal risk",
+    "Tree replaced wholesale with another project's code, so authorship is unclear",
+    "Forks of a viral project are a common vector for tampered builds"
    ],
    "risk_level": "high",
-   "claude_code_tip": "Do not run anything; use Claude Code only to browse the file list over HTTPS."
+   "claude_code_tip": "Do not run. Prefer reading the diff against the upstream project via Claude Code on HTTPS source only, and look for added scripts or network calls."
+  },
+  {
+   "full_name": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "stars": 2399,
+   "language": "JavaScript",
+   "category": "Developer Tools",
+   "what": "An agent skill for Claude Code, Cursor and Codex that claims to turn prompts into formally verified code. For developers using AI coding agents.",
+   "advantages": [
+    "MIT licence",
+    "Works with Claude Code, Cursor and Codex",
+    "Documented install and setup command"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Installs via npm commands and then a setup command that edits agent configuration",
+    "Self-promotional claims (token counts, trending badges) that cannot be verified",
+    "Skills can steer an agent with broad file and shell permissions",
+    "Only 1 open issue for 2,400 stars"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Before installing, clone to a throwaway folder and ask Claude Code to list every file the setup writes, hooks it adds and commands it runs. Install per-project, not globally."
+  },
+  {
+   "full_name": "gary23w/f-ck_data_brokers",
+   "url": "https://github.com/gary23w/f-ck_data_brokers",
+   "stars": 2096,
+   "language": "Python",
+   "category": "Security",
+   "what": "A Python script that sends opt-out and deletion requests to data brokers on your behalf under GDPR, CCPA and similar laws. For privacy-minded individuals.",
+   "advantages": [
+    "MIT licence with CI test badge",
+    "Single script, easy to read",
+    "Practical privacy purpose"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "You enter personal data (name, email, address) that the script sends to many third parties",
+    "Single-script from a new account; stars high for a 4-day-old repo",
+    "Broker sites may change; requests may fail"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Have Claude Code read the single script first and list every outbound URL and what personal fields are sent to each. Run it with a throwaway email address."
+  },
+  {
+   "full_name": "ZigZagBoi1/ScarlettPort",
+   "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+   "stars": 1736,
+   "language": "Rust",
+   "category": "Games & Creative",
+   "what": "A native PC port layer that runs an Xbox Series X|S title's x64 code on the CPU and recompiles its RDNA2 GPU code for your graphics card, from the user's own dump.",
+   "advantages": [
+    "Active development (240 forks, 65 open issues)",
+    "Documented launcher and runtime",
+    "Topics describe the technical approach"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "License is reported as NOASSERTION, so terms are unclear",
+    "Requires copyrighted game files; legal risk",
+    "Executes unmodified console code and recompiled shaders",
+    "Part of a viral cluster of similar projects; stars high for a 6-day-old repo"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run it. Ask Claude Code to read the repo's LICENSE and build scripts in a throwaway clone and list downloads, network calls and file writes first."
+  },
+  {
+   "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+   "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+   "stars": 1856,
+   "language": "C#",
+   "category": "Other",
+   "what": "A Windows 11 desktop app to customise Mica and Acrylic backdrop effects for Win32 windows. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "quartzdev666/windows-pdf-editor",
+   "url": "https://github.com/quartzdev666/windows-pdf-editor",
+   "stars": 1824,
+   "language": "Python",
+   "category": "Other",
+   "what": "A Windows PDF editor to merge, split, rotate, crop and reorder pages. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "Codelab781/windows-clipboard-sync-manager",
+   "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+   "stars": 1785,
+   "language": "C#",
+   "category": "Other",
+   "what": "A clipboard manager for Windows with history and cross-device sync of text, images and files. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source",
+    "Category (clipboard, keystroke or input handling) gives the app access to sensitive data such as passwords"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "hollow-445/windows-keyboard-manager",
+   "url": "https://github.com/hollow-445/windows-keyboard-manager",
+   "stars": 1720,
+   "language": "Haskell",
+   "category": "Developer Tools",
+   "what": "A Windows keyboard remapper with layers and tap-hold actions. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source",
+    "Category (clipboard, keystroke or input handling) gives the app access to sensitive data such as passwords"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "Quill400/windows-image-viewer",
+   "url": "https://github.com/Quill400/windows-image-viewer",
+   "stars": 1668,
+   "language": "C++",
+   "category": "Other",
+   "what": "A Windows image viewer and photo manager with editing and optional video playback. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "riveran0226/windows-explorer-blur-mica",
+   "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+   "stars": 1622,
+   "language": "C++",
+   "category": "Other",
+   "what": "A tool to add blur, Acrylic and Mica effects to Windows File Explorer. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+   "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+   "stars": 1608,
+   "language": "C++",
+   "category": "Developer Tools",
+   "what": "Software KVM to share one keyboard and mouse across Windows, macOS and Linux machines. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source",
+    "Category (clipboard, keystroke or input handling) gives the app access to sensitive data such as passwords"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "flint63-code/gitdesk-windows",
+   "url": "https://github.com/flint63-code/gitdesk-windows",
+   "stars": 1490,
+   "language": "C#",
+   "category": "Developer Tools",
+   "what": "A Git GUI client for Windows with commit history, branches, SSH and LFS. Aimed at general Windows users.",
+   "advantages": [
+    "Permissive licence stated in README",
+    "Clear feature description"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "peak85-sketch/stardew-valley-mod-manager",
+   "url": "https://github.com/peak85-sketch/stardew-valley-mod-manager",
+   "stars": 1485,
+   "language": "C#",
+   "category": "Games & Creative",
+   "what": "A mod manager for Stardew Valley with SMAPI support, updates and profiles.",
+   "advantages": [
+    "MIT licence",
+    "Focused scope"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "About 1,500 stars with 0 forks and a single commit pushed within seconds",
+    "Distributed as a prebuilt Windows binary from Releases",
+    "Mod managers download and install third-party code into the game"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
+  },
+  {
+   "full_name": "umbradev315/ffmpeg-video-audio-converter",
+   "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
+   "stars": 1404,
+   "language": "Kotlin",
+   "category": "Other",
+   "what": "An FFmpeg GUI for Windows to convert media, batch process and run VMAF/PSNR/SSIM quality analysis.",
+   "advantages": [
+    "MIT licence",
+    "Clear feature list"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Stars (about 1,500 to 1,900) far out of proportion to forks (0-1) and activity; repo was created and last pushed within minutes, a strong star-farming signal",
+    "Installation is a prebuilt binary downloaded from Releases, which cannot be verified against the source",
+    "Bundles libvlc.dll next to the executable although the repo language is Kotlin, which is inconsistent"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the release binary. In an empty throwaway folder, ask Claude Code to read the source over HTTPS only and list network calls, file writes, registry changes and any bundled DLLs, and compare them with the Releases zip contents before trusting it."
   }
  ]
 }
