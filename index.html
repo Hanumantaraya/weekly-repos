@@ -37,6 +37,7 @@ ul{margin:0;padding-left:20px}
   <div class="sub" id="gen"></div>
 </header>
 <nav id="tabs"></nav>
+<style>h2.sec{margin:28px 0 8px;font-size:1.2rem}</style>
 <main id="list"></main>
 <script>
 // All report.json text comes from AI reading untrusted READMEs: render with textContent only, never innerHTML.
@@ -55,7 +56,12 @@ function render() {
   const list = $('list'); list.replaceChildren();
   const shown = repos.filter(r => active === 'All' || r.category === active);
   if (!shown.length) list.append(el('div', 'empty', 'No repos yet. The first report arrives Monday.'));
-  shown.forEach(r => {
+  const SECS = [['creator', 'Section 1: Create reels, videos and documentaries'], ['general', 'Section 2: Other top GitHub repos this week']];
+  const seen = {};
+  const order = [...shown].sort((a, b) => SECS.findIndex(x => x[0] === (a.section || 'general')) - SECS.findIndex(x => x[0] === (b.section || 'general')));
+  order.forEach(r => {
+    const sec = SECS.find(x => x[0] === (r.section || 'general'));
+    if (!seen[sec[0]]) { seen[sec[0]] = 1; list.append(el('h2', 'sec', sec[1])); }
     const c = el('div', 'card');
     const h = el('h2'); const a = el('a', '', r.full_name); a.href = safeUrl(r.url); a.target = '_blank'; a.rel = 'noopener noreferrer';
     const lvl = ['low', 'medium', 'high'].includes(r.risk_level) ? r.risk_level : 'medium';
