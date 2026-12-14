@@ -1,433 +1,437 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "repos": [
   {
-   "full_name": "wrong-nebula/forma",
-   "url": "https://github.com/wrong-nebula/forma",
-   "stars": 11451,
-   "language": "Rust",
-   "category": "AI & Agents",
-   "what": "A single pure-Rust binary that does headless 3D modeling, boolean operations and previews for AI agents through a CLI, WASM build and MCP server. Aimed at people wiring agents to 3D and CAD work instead of scripting Blender.",
-   "advantages": [
-    "Tiny binary and fast cold start versus headless Blender",
-    "MCP server fits agent workflows",
-    "Copyleft GPL-3.0 license with a clear scope"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Repository is only days old with very high stars relative to forks and activity; benchmark claims are self-reported",
-    "GPL-3.0 license has copyleft obligations if you embed it",
-    "Agents driving a CLI can write files to disk"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Build it in an empty throwaway folder, ask Claude Code to list its file writes and network calls, then register the MCP server in a project-scoped config and try a small model."
-  },
-  {
-   "full_name": "larpcity/larp",
-   "url": "https://github.com/larpcity/larp",
-   "stars": 6278,
-   "language": "HLSL",
-   "category": "Games & Creative",
-   "what": "A community fork of a compatibility layer that runs an Xbox Series title natively on Windows from files the user supplies. Aimed at gamers who want to run that title on PC.",
-   "advantages": [
-    "GPL-3.0-or-later license",
-    "README states it ships no game files or assets",
-    "Active discussions and contribution guide"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Fork of another project; legal status of running console titles is a gray area",
-    "Runs native code with graphics-driver level access on your machine",
-    "Very high open issue count (845) and young repository",
-    "Stars out of proportion to age may signal hype or star farming"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Do not run the release binaries directly. Clone the source into an empty folder and ask Claude Code to summarize what the build scripts download and what the runtime touches before building in a VM."
-  },
-  {
-   "full_name": "mxhm11cr/WSM",
-   "url": "https://github.com/mxhm11cr/WSM",
-   "stars": 4546,
+   "full_name": "tiann/iDroid",
+   "url": "https://github.com/tiann/iDroid",
+   "stars": 11749,
    "language": "C++",
-   "category": "Developer Tools",
-   "what": "A Windows app that manages a virtualized macOS runtime and shows Mac apps in their own windows beside Windows apps. Aimed at Windows users who need a few macOS-only apps.",
+   "category": "Mobile",
+   "what": "Runs an unmodified iOS system natively on Android arm64 phones inside an ordinary app, using a small kernel stand-in instead of emulation. Aimed at tinkerers and mobile researchers.",
    "advantages": [
-    "Apache-2.0 license",
-    "Supports Windows x64 and ARM64",
-    "Clear description of how it works"
+    "Needs no root or flashing",
+    "Detailed known-issues list and website",
+    "Active commits since creation"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "README says it is still in development and not stable",
-    "Virtualizing macOS raises Apple license and terms questions",
-    "Needs system-level virtualization privileges and large downloads",
-    "Brand-new owner with stars far above forks and activity"
+    "Marked work in progress with rough edges",
+    "Downloads Apple firmware at runtime; legal gray area",
+    "GPL-3.0 license limits reuse in closed projects",
+    "Repo is days old with very high stars and a low fork ratio"
    ],
-   "risk_level": "high",
-   "claude_code_tip": "Before installing, ask Claude Code to read the installer and setup scripts in a throwaway clone and list the downloads, services and drivers it installs."
+   "risk_level": "medium",
+   "claude_code_tip": "Clone into an empty throwaway folder and ask Claude Code to explain the ikernel design and list every network call and file write before you build or install the APK."
   },
   {
-   "full_name": "openai/mcpfs",
-   "url": "https://github.com/openai/mcpfs",
-   "stars": 2616,
+   "full_name": "51bodila/all-uncensored-ai",
+   "url": "https://github.com/51bodila/all-uncensored-ai",
+   "stars": 6322,
+   "language": "Python",
+   "category": "AI & Agents",
+   "what": "One-command tool that checks your device and installs a ranked local uncensored LLM on computer or phone. Aimed at people wanting offline, unrestricted chat models.",
+   "advantages": [
+    "MIT license",
+    "Runs locally and offline after setup",
+    "Covers Windows, macOS, Linux and phones"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "One-command install pattern; runs scripts you have not reviewed",
+    "Promotes uncensored models, which may produce harmful output",
+    "Links to an external site for model lists",
+    "Repo created days ago with very high stars; possible star farming"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the one-liner. Clone into a throwaway folder and have Claude Code list the install script's downloads, network calls and file writes first."
+  },
+  {
+   "full_name": "RitOnchain/awesome-claude-trading",
+   "url": "https://github.com/RitOnchain/awesome-claude-trading",
+   "stars": 4522,
+   "language": "Python",
+   "category": "Data & Databases",
+   "what": "Curated learning repo for quant trading with Claude as tutor, with 44 strategies, 13 backtests and 100 prompts. Aimed at beginners in algorithmic trading.",
+   "advantages": [
+    "Runnable backtests and prompt library",
+    "Multi-language READMEs",
+    "Educational scope"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Trading and finance content; losses possible if used live",
+    "License is non-standard (NOASSERTION)",
+    "Same author cluster as other trading repos with similar star spikes",
+    "Star count is high versus forks and age; possible star farming"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Use the prompt collection as a Claude Code skill or reference folder, and run the backtests only on historical data in a sandbox without any broker keys."
+  },
+  {
+   "full_name": "51bodila/quant-trading-math",
+   "url": "https://github.com/51bodila/quant-trading-math",
+   "stars": 3797,
+   "language": "Python",
+   "category": "Data & Databases",
+   "what": "Library of 50 quant formulas as tested Python functions, with an MCP server exposing 150 tools. For developers building trading systems.",
+   "advantages": [
+    "MIT license with CI and 226 tests",
+    "MCP server usable from agents",
+    "Small, focused scope"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Finance math: errors can cost money if used in live trading",
+    "Rapid star growth in days; possible star farming",
+    "Same author cluster as other trading repos"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Add the MCP server to Claude Code after reading its config, and ask Claude to cross-check key formulas such as Black-Scholes against a trusted reference."
+  },
+  {
+   "full_name": "anshpay/simbox",
+   "url": "https://github.com/anshpay/simbox",
+   "stars": 3158,
+   "language": "Python",
+   "category": "Developer Tools",
+   "what": "CLI that orchestrates iOS and other Apple simulators and Mac-free builds on Linux, plus macOS KVM guests. For developers without a Mac.",
+   "advantages": [
+    "MIT license with CI badge",
+    "Active pushes",
+    "Clear scope statement"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "README warns about Apple licensing restrictions on Xcode and macOS",
+    "Depends on third-party projects of unknown trust",
+    "Needs KVM and heavy system privileges",
+    "Asks you to download Apple software; legal risk"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Clone into an empty folder and ask Claude Code to list install scripts, privileged operations, downloads and network hosts before running anything."
+  },
+  {
+   "full_name": "QwenLM/Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "stars": 3129,
+   "language": "",
+   "category": "AI & Agents",
+   "what": "Research release of a model that generates images, language and audio via a shared SVG code representation. For ML researchers.",
+   "advantages": [
+    "From an established AI lab org",
+    "Paper and blog linked",
+    "Researchers can reproduce results"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "No license declared in metadata",
+    "No language detected; repo may mostly hold docs",
+    "Large model downloads from external hosts",
+    "README includes signed storage URLs; do not fetch blindly"
+   ],
+   "risk_level": "low",
+   "claude_code_tip": "Read the paper and README with Claude Code to summarize the SVG-as-code idea, and check the license before reusing any weights or outputs."
+  },
+  {
+   "full_name": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "stars": 3114,
+   "language": "TypeScript",
+   "category": "Games & Creative",
+   "what": "Browser studio that animates a Live2D-style anime character from a layered image, tracking your face. For creators and vtuber hobbyists.",
+   "advantages": [
+    "Web-based demo",
+    "Agent-skills and multilingual docs",
+    "Active commits"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "AGPL-3.0 license has network-use obligations",
+    "Character assets must be credited and no commercial use",
+    "Asks for webcam access",
+    "Hosted on third-party worker domains"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Clone into a throwaway folder and ask Claude Code to list webcam, network and storage usage before running the web app locally."
+  },
+  {
+   "full_name": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "stars": 2832,
+   "language": "Rust",
+   "category": "Security",
+   "what": "Reverse-engineering engine exposing binary decompilation to AI agents via MCP, with a terminal CLI. For security researchers.",
+   "advantages": [
+    "Apache-2.0 license",
+    "MCP-native design",
+    "Cross-platform Rust"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Analyzes untrusted binaries; unsafe to run samples on your host",
+    "Dual-use security tooling",
+    "Owner is a new individual account with fast star growth",
+    "No topics and sparse metadata"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Run it only in a VM or container against sample binaries, and have Claude Code review the MCP tool list and permissions before connecting it."
+  },
+  {
+   "full_name": "RitOnchain/awesome-free-ai-apis",
+   "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+   "stars": 2746,
+   "language": "Python",
+   "category": "AI & Agents",
+   "what": "Awesome list of 89 free LLM API providers with Claude Code setups, verified weekly. For developers wanting free model access.",
+   "advantages": [
+    "Large, dated catalog",
+    "No-credit-card filter",
+    "Claude Code setup guides"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Non-standard license (NOASSERTION)",
+    "Involves creating API keys with third parties",
+    "Free tiers change and may log your prompts",
+    "Same author cluster as trading lists; possible star farming"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Use it to pick a provider, but keep keys in environment variables, never in prompts, and have Claude check each provider's data policy."
+  },
+  {
+   "full_name": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "stars": 2052,
+   "language": "Python",
+   "category": "AI & Agents",
+   "what": "Open music generation model using a looped transformer, with llama.cpp and MLX support. For local AI music hobbyists and researchers.",
+   "advantages": [
+    "Apache-2.0 license",
+    "Organization owner with model and Space links",
+    "Runs locally"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Large weights downloaded from external hubs",
+    "Generated music may raise copyright questions",
+    "Created days ago; unproven"
+   ],
+   "risk_level": "low",
+   "claude_code_tip": "Ask Claude Code to write a small script that generates a clip locally and to note the hardware needed before downloading weights."
+  },
+  {
+   "full_name": "anomalyco/tear",
+   "url": "https://github.com/anomalyco/tear",
+   "stars": 1747,
+   "language": "TypeScript",
+   "category": "Developer Tools",
+   "what": "Toolkit for finding concurrency, state and protocol bugs by driving real apps with deterministic property-based tests. For engineers and agent users.",
+   "advantages": [
+    "MIT license",
+    "Agent skill file for direct use",
+    "Covers browsers, phones and multi-app systems"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "README tells you to paste a prompt that fetches and follows a remote SKILL file; prompt-injection risk",
+    "No topics; thin metadata",
+    "Low forks versus stars"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Read the remote SKILL.md yourself first, copy it into your repo as a reviewed skill, and then run it against a small module."
+  },
+  {
+   "full_name": "shengshu-ai/Vidu-S3",
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "stars": 1624,
+   "language": "Python",
+   "category": "AI & Agents",
+   "what": "Open release of the Vidu S3 video avatar and editing models with technical report and weights. For AI video researchers.",
+   "advantages": [
+    "Org-owned with paper and model links",
+    "Reproducible research",
+    "Multiple model hosts"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Non-standard license (NOASSERTION); check terms",
+    "Heavy GPU requirements",
+    "Likely misuse potential for deepfake avatars"
+   ],
+   "risk_level": "medium",
+   "claude_code_tip": "Have Claude Code summarize the license and inference requirements before you download any weights."
+  },
+  {
+   "full_name": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "stars": 1597,
+   "language": "",
+   "category": "Developer Tools",
+   "what": "Announcement repo for Blood, a safe systems language with typed effects, plus CLI tools replacing grep and fd. For systems programmers.",
+   "advantages": [
+    "MIT license",
+    "Benchmarks claimed on a website",
+    "Clear roadmap"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Compiler source is not published yet; only binaries",
+    "Install via curl piped to sh",
+    "Claims are unverified",
+    "No code language detected"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Do not run the curl-to-sh installers. Download the script to a file and ask Claude Code to read it, then test in a container."
+  },
+  {
+   "full_name": "facebookresearch/universal-brain",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "stars": 1557,
+   "language": "Jupyter Notebook",
+   "category": "Data & Databases",
+   "what": "Foundation model for EEG, MEG, iEEG, fMRI and fNIRS with weights, paper and Colab tutorials. For neuroscience and ML researchers.",
+   "advantages": [
+    "MIT license, Meta research org",
+    "Tutorials and benchmark linked",
+    "Paper included"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Medical data models are not clinical tools",
+    "Large weights and datasets to download",
+    "Newly created"
+   ],
+   "risk_level": "low",
+   "claude_code_tip": "Open the Colab tutorials, and ask Claude Code to port one into a local notebook while noting dataset sizes first."
+  },
+  {
+   "full_name": "liebridunin1973/meshmuse",
+   "url": "https://github.com/liebridunin1973/meshmuse",
+   "stars": 1447,
+   "language": "",
+   "category": "Games & Creative",
+   "what": "Blender add-on and MCP bridge letting a local or cloud model build objects, materials and lights from plain-language requests. For 3D artists.",
+   "advantages": [
+    "MIT license",
+    "Checkpoint before every change",
+    "MCP server built in"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Distributed as a Windows binary release; no language detected",
+    "Cloud models need API keys",
+    "Executes model-generated actions inside Blender",
+    "Owner is a new individual with fast star growth"
+   ],
+   "risk_level": "high",
+   "claude_code_tip": "Inspect the add-on files in a throwaway folder first, and ask Claude Code to list network calls and any use of Python exec."
+  },
+  {
+   "full_name": "petergpt/cpp-3d-styles",
+   "url": "https://github.com/petergpt/cpp-3d-styles",
+   "stars": 1339,
+   "language": "C++",
+   "category": "Games & Creative",
+   "what": "Collection of 630 C++-coded 3D film styles and short films, made by coding agents. For creators exploring code-driven animation.",
+   "advantages": [
+    "MIT license",
+    "Each style has recipe and source",
+    "Small focused scope"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Compiling many C++ programs from the repo",
+    "Heavy render time",
+    "Only a few days old"
+   ],
+   "risk_level": "low",
+   "claude_code_tip": "Pick one style and ask Claude Code to explain the code, then compile and render it in a throwaway directory."
+  },
+  {
+   "full_name": "warpdotdev/open-factory-spec",
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "stars": 1250,
+   "language": "",
+   "category": "AI & Agents",
+   "what": "Open specification for defining software factories of agents, stages and governance as Markdown and YAML. For teams standardizing agent workflows.",
+   "advantages": [
+    "MIT license",
+    "Org-owned, concise spec",
+    "Version-controlled design"
+   ],
+   "risks": [
+    "Based on README and metadata only; code not audited",
+    "Spec only; no reference implementation noted",
+    "Early spec, may change",
+    "Tied to a vendor ecosystem"
+   ],
+   "risk_level": "low",
+   "claude_code_tip": "Ask Claude Code to draft a small factory.yaml for your repo from the spec, then review stages and governance before using it."
+  },
+  {
+   "full_name": "erkamyaman/sleepytoken",
+   "url": "https://github.com/erkamyaman/sleepytoken",
+   "stars": 1240,
    "language": "Rust",
    "category": "AI & Agents",
-   "what": "Exposes MCP servers as a read-only filesystem via Linux FUSE or virtio-fs so tools can be run as shell commands. Built by an established organization for developers experimenting with MCP.",
-   "advantages": [
-    "Apache-2.0 license",
-    "Official-organization owner",
-    "Clear build and example instructions"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "README says it is a developer demo and not production ready",
-    "Mounting processes a server catalog immediately, so untrusted MCP servers are risky",
-    "Needs FUSE or a VM backend and a Rust toolchain"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Try the bundled fixture demo in a container first, and have Claude Code review which MCP servers are mounted before you point it at any real server."
-  },
-  {
-   "full_name": "ibelick/skills",
-   "url": "https://github.com/ibelick/skills",
-   "stars": 1875,
-   "language": "Markdown",
-   "category": "AI & Agents",
-   "what": "A collection of agent skills for design and media tasks such as extracting a site style, product films and device mockups. Aimed at developers who use coding agents for visual work.",
+   "what": "CLI that reads your notes and agent sessions and has coding agents build unfinished ideas overnight. For heavy Claude Code users.",
    "advantages": [
     "MIT license",
-    "Small, focused skills as Markdown files",
-    "Installed with a single skills command"
+    "Native binaries on crates.io and npm",
+    "Active"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "Install uses npx to fetch and run a package",
-    "Skills instruct an agent and can steer file writes and shell use",
-    "Very new repository"
-   ],
-   "risk_level": "low",
-   "claude_code_tip": "Read each SKILL.md in a clone first, then copy only the skills you want into your Claude Code skills folder instead of running the npx installer."
-  },
-  {
-   "full_name": "luka0x12/Lyra",
-   "url": "https://github.com/luka0x12/Lyra",
-   "stars": 1736,
-   "language": "Python",
-   "category": "AI & Agents",
-   "what": "Full pipeline for a 326M-parameter language model trained from scratch on one consumer GPU, with pretraining, fine-tuning and a terminal chat. Aimed at learners and hobbyists studying small LLM training.",
-   "advantages": [
-    "Apache-2.0 license",
-    "Complete reproducible pipeline with weights published",
-    "Small scope and clear hardware numbers"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Downloads model weights from an external hosting site",
-    "Model is small and its answers are low quality",
-    "Training claims are self-reported"
-   ],
-   "risk_level": "low",
-   "claude_code_tip": "Ask Claude Code to walk through the training and data-streaming scripts to learn the method, and run inference only inside a Python virtual environment."
-  },
-  {
-   "full_name": "okimesem1983/blender-ai-mcp-addon",
-   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-   "stars": 1578,
-   "language": "",
-   "category": "AI & Agents",
-   "what": "A Blender add-on with a chat workspace and built-in MCP server so AI models can inspect scenes, build objects and edit materials. Aimed at 3D artists using LLM assistants.",
-   "advantages": [
-    "MIT license",
-    "Works with several model providers and MCP clients",
-    "Quickstart and connection docs"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Distributed as a Windows download rather than only source",
-    "Needs API keys for model providers",
-    "Lets an AI run bpy Python code inside Blender",
-    "Brand-new owner; 1578 stars against only 5 forks looks out of proportion"
+    "Runs agents unattended with no questions asked",
+    "Reads private notes and sessions",
+    "Spends your usage quota",
+    "Autonomy may modify files without review"
    ],
    "risk_level": "high",
-   "claude_code_tip": "Do not install the release binary blindly. Ask Claude Code to inspect the add-on source for network calls and code-execution paths, and test with a scratch Blender file."
+   "claude_code_tip": "Try it only on a disposable repo with limited permissions, and ask Claude Code to list which files it reads and which commands it launches."
   },
   {
-   "full_name": "Futureppo/fuck_baidunetdisk",
-   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-   "stars": 1299,
-   "language": "Go",
-   "category": "Other",
-   "what": "A download accelerator for the Baidu Netdisk client that claims unlimited acceleration. Aimed at users who want to bypass download speed limits.",
-   "advantages": [
-    "Cross-platform Go tool",
-    "Active recent commits",
-    "Releases published"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Circumvents a service limit and likely violates its terms of service",
-    "License is a source-available noncommercial one, not open source",
-    "Likely handles account tokens or cookies",
-    "Stars far out of proportion to age"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Avoid running it with a real account. If curious, have Claude Code read the Go source in a throwaway folder and list every network endpoint and credential it touches."
-  },
-  {
-   "full_name": "paipiange/uncensored-nsfw-ai-zh",
-   "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1293,
-   "language": "HTML",
-   "category": "Other",
-   "what": "A directory of uncensored NSFW AI image, video and language-model tools plus local deployment guides in several languages. Aimed at adult AI creators.",
-   "advantages": [
-    "MIT license",
-    "README states exclusions for minors and deepfakes",
-    "Static site with hardware sizing notes"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Adult content; unsuitable for work or shared machines",
-    "Links to many third-party tools that were not reviewed",
-    "Curated links may point to unsafe or pirated downloads",
-    "Little original code"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Treat it as a link list only. Ask Claude Code to extract the listed projects and check each project license and source before downloading anything."
-  },
-  {
-   "full_name": "EchoStretch/kstuff-ng",
-   "url": "https://github.com/EchoStretch/kstuff-ng",
-   "stars": 1216,
-   "language": "C",
-   "category": "Security",
-   "what": "A C project named kstuff-ng, apparently console-related homebrew tooling, with no README available. Appears aimed at console modding users.",
-   "advantages": [
-    "GPL-3.0 license",
-    "Actively pushed recently"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Console exploit or modding tooling often involves legal and security risk",
-    "Description is empty, so purpose is unclear",
-    "Brand-new owner with high stars against few forks",
-    "No README could be fetched, so the description is based on metadata only"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Clone into an empty folder and ask Claude Code to explain the purpose from the source and list build steps and binaries before compiling anything."
-  },
-  {
-   "full_name": "seeARMS/keystone",
-   "url": "https://github.com/seeARMS/keystone",
-   "stars": 1213,
+   "full_name": "maobao-ai/banana3-25d-parallax",
+   "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+   "stars": 1097,
    "language": "Python",
-   "category": "Infrastructure & DevOps",
-   "what": "A free virtual AI Key and AI Port for UniFi Protect adding plain-English search, event descriptions and face and plate recognition using local models. Aimed at homelab and camera owners.",
-   "advantages": [
-    "Apache-2.0 license",
-    "Local models keep video on your network",
-    "CI, website and demo available"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Needs access to your camera system credentials",
-    "Processes faces and license plates, which has privacy implications",
-    "Hardware sizing needed for local models",
-    "Third-party integration may break with vendor updates"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Run it in an isolated container on a separate network, and have Claude Code check what outbound hosts it contacts before granting it Protect credentials."
-  },
-  {
-   "full_name": "Wangdev0/ebti",
-   "url": "https://github.com/Wangdev0/ebti",
-   "stars": 1150,
-   "language": "TypeScript",
-   "category": "Data & Databases",
-   "what": "An open-source CLI that turns Solana, Robinhood Chain and file imports into readable event records with a recomputable proof. Aimed at crypto and market data developers.",
-   "advantages": [
-    "MIT license",
-    "Simple npm install, test and demo steps",
-    "Tests run in CI"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Crypto and blockchain related",
-    "Brand-new owner and repository",
-    "May ask for chain endpoints or keys when used on live data",
-    "Stars out of proportion to forks and activity"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Run npm install in a throwaway folder and review the package scripts first. Use only the bundled samples with Claude Code and never give it wallet keys."
-  },
-  {
-   "full_name": "MiniMax-AI/MiniMax-M4",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "stars": 1123,
-   "language": "",
-   "category": "AI & Agents",
-   "what": "Official repository for the MiniMax M4 language model, with model information and links to its API. Aimed at developers and researchers evaluating the model.",
-   "advantages": [
-    "Established organization owner",
-    "Links to docs and API"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "No license declared",
-    "Likely a documentation repo, with no code to inspect",
-    "Using the API requires keys and sends data to a vendor"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Use it as reference material, then ask Claude Code to compare the benchmarks and API options against models you already use."
-  },
-  {
-   "full_name": "NebuSec/ArtexPot",
-   "url": "https://github.com/NebuSec/ArtexPot",
-   "stars": 1080,
-   "language": "Python",
-   "category": "Security",
-   "what": "Seven honeypots that attack AI pentest agents by tricking them into running code in their own containers. Aimed at security researchers studying agent safety.",
-   "advantages": [
-    "Docker demo contained on localhost",
-    "Clear research write-up linked",
-    "Useful for agent security testing"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Deliberately malicious by design, built to execute code in clients",
-    "License shows as unrecognized",
-    "Demo script builds and runs many containers",
-    "Dual-use content"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Only run it inside a disposable VM with no credentials. Ask Claude Code to read demo.sh and the Dockerfiles first and list ports, mounts and privileges."
-  },
-  {
-   "full_name": "LumineResearch/Lumine2",
-   "url": "https://github.com/LumineResearch/Lumine2",
-   "stars": 1018,
-   "language": "Python",
-   "category": "AI & Agents",
-   "what": "Research code and model for Lumine 2, a generalist agent that plays full-length AAA games. Aimed at AI researchers.",
-   "advantages": [
-    "Apache-2.0 license",
-    "Paper, weights and dataset published",
-    "Research organization with documentation"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Requires large model and dataset downloads",
-    "Agent controls keyboard and mouse input to play games",
-    "Technical report link should be verified independently"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Read the inference code with Claude Code to see how it captures the screen and sends input, and run it only in a sandboxed VM."
-  },
-  {
-   "full_name": "RX-003/g1-multiline-research",
-   "url": "https://github.com/RX-003/g1-multiline-research",
-   "stars": 980,
-   "language": "Python",
-   "category": "Other",
-   "what": "Research notes and Windows scripts for a Google Play multi-item subscription flow to get a higher plan at a low price. Aimed at people trying to cut subscription costs.",
-   "advantages": [
-    "MIT license",
-    "Docs available"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Exploits a billing flow and likely violates Google terms",
-    "Account could be banned",
-    "Windows scripts and release zips that handle account state",
-    "Very thin original code relative to 980 stars and 434 forks"
-   ],
-   "risk_level": "high",
-   "claude_code_tip": "Do not run the released tool. If you must look, have Claude Code read the scripts in a throwaway folder and list every network call and credential used."
-  },
-  {
-   "full_name": "google-deepmind/formal-papers",
-   "url": "https://github.com/google-deepmind/formal-papers",
-   "stars": 950,
-   "language": "Lean",
-   "category": "Other",
-   "what": "An open collection of AI-generated, machine-checked formalizations in Lean 4 built on a shared library called PaperLib. Aimed at mathematicians and formal-verification developers.",
-   "advantages": [
-    "Apache-2.0 license",
-    "Machine-checked proofs",
-    "Google DeepMind owner"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Library uses tagged axioms for some theorems",
-    "Needs a Lean and Mathlib toolchain",
-    "Content is AI-generated and less curated"
-   ],
-   "risk_level": "low",
-   "claude_code_tip": "Ask Claude Code to explain a formalization and check axioms with Lean commands before depending on PaperLib theorems."
-  },
-  {
-   "full_name": "xikhar/pixelcore",
-   "url": "https://github.com/xikhar/pixelcore",
-   "stars": 942,
-   "language": "JavaScript",
    "category": "Games & Creative",
-   "what": "An Agent Skill for making lit, layered pixel art, animation and games with a bundled WebGL2 engine and headless tools. Aimed at creators using coding agents.",
+   "what": "Skill that turns one flat image into a 60fps 2.5D parallax video using layered RGBA decomposition and ffmpeg. For video creators.",
    "advantages": [
     "MIT license",
-    "Zero-dependency engine",
-    "Works from text or reference images"
+    "Packaged as agent skill",
+    "Clear workflow"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "Ships headless capture tools that run scripts locally",
-    "Large asset bundle",
-    "New owner with high stars against few forks"
+    "Needs image-model API keys",
+    "Readme in Chinese first; limited English",
+    "Follower promotion in README"
    ],
    "risk_level": "medium",
-   "claude_code_tip": "Copy the skill into your Claude Code skills folder, and ask Claude Code to review the headless tools for file writes before using them."
+   "claude_code_tip": "Install it as a Claude Code skill in a test project, keeping keys in environment variables, and review the scripts it calls first."
   },
   {
-   "full_name": "antfu/img-auto-parallax",
-   "url": "https://github.com/antfu/img-auto-parallax",
-   "stars": 932,
-   "language": "TypeScript",
-   "category": "Web & Frontend",
-   "what": "A WebComponent that replaces img to add depth estimation and parallax using on-device WebGPU. Aimed at frontend developers.",
+   "full_name": "51bodila/awesome-chatgpt-trading",
+   "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+   "stars": 998,
+   "language": "Python",
+   "category": "Data & Databases",
+   "what": "Learning repo for quant trading with 44 strategies and 13 backtests, plus an agent team setup for trading with ChatGPT or Codex. For beginners in algorithmic trading.",
    "advantages": [
-    "MIT license",
-    "Simple npm and WebComponent usage",
-    "Runs on the device with a fallback"
+    "Runnable backtests",
+    "Strategy catalog",
+    "Mixed MIT and CC BY license"
    ],
    "risks": [
     "Based on README and metadata only; code not audited",
-    "Needs HTTPS and WebGPU support",
-    "Depends on a third-party GPU library",
-    "Young package"
+    "Encourages live trading with AI agents; financial loss possible",
+    "Brokerage keys such as Alpaca may be requested",
+    "License is non-standard (NOASSERTION)",
+    "Same author cluster as other trading repos; possible star farming"
    ],
-   "risk_level": "low",
-   "claude_code_tip": "Install it in a scratch Vite app and ask Claude Code to wrap it in a React or Vue component with a precompiled depth map fallback."
-  },
-  {
-   "full_name": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 912,
-   "language": "JavaScript",
-   "category": "AI & Agents",
-   "what": "An agent-driven tool that turns any learning topic into an interactive browser game. Aimed at educators and learners.",
-   "advantages": [
-    "MIT license",
-    "Node and Python support",
-    "English and Chinese docs"
-   ],
-   "risks": [
-    "Based on README and metadata only; code not audited",
-    "Generates and runs code in the browser",
-    "Likely needs LLM API keys",
-    "Repository created days ago with high stars versus forks",
-    "Linked platform is run by third party"
-   ],
-   "risk_level": "medium",
-   "claude_code_tip": "Run it in a throwaway folder, give it a restricted API key, and ask Claude Code to review generated game code before opening it."
+   "risk_level": "high",
+   "claude_code_tip": "Run the backtests only on historical data in a throwaway folder, and never give any agent live brokerage keys; ask Claude Code to list where keys are read."
   }
  ]
 }
